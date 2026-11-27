@@ -18,7 +18,7 @@ A Python command-line tool for analyzing DNA sequences. Built for bioinformatics
 ## Installation
 
 ```bash
-git clone https://github.com/amitsjc/dna-sequence-analyzer.git
+git clone https://github.com/amitbrao/dna-sequence-analyzer.git
 cd dna-sequence-analyzer
 pip install -r requirements.txt
 ```
